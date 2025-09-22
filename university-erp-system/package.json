@@ -1,0 +1,35 @@
+{
+  "name": "university-erp-system",
+  "version": "1.0.0",
+  "description": "A comprehensive cloud-based, AI-powered ERP system for universities",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-server": "cd server && npm install",
+    "install-client": "cd client && npm install",
+    "install-all": "npm run install-server && npm run install-client",
+    "start": "cd server && npm start",
+    "test": "jest",
+    "heroku-postbuild": "npm run install-all && npm run build"
+  },
+  "keywords": [
+    "university",
+    "erp",
+    "education",
+    "student-management",
+    "ai-powered",
+    "cloud-based"
+  ],
+  "author": "Krishit Dubey",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "jest": "^29.7.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

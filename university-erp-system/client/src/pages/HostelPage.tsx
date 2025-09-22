@@ -1,0 +1,1 @@
+export { HostelPage as default } from './AllPages';
